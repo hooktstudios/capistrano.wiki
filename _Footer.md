@@ -1,0 +1,1 @@
+[Like and share ](https://github.com/hooktstudios/ja-bcode.wiki.git)
